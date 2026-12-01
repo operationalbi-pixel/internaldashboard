@@ -1,21 +1,22 @@
 <!doctype html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Akses Dashboard | Bakerzin</title>
+  <meta name="theme-color" content="#b00020">
+  <title>Access Denied</title>
   <style>
-    body { margin: 0; padding: 3rem 1.5rem; font: 1rem/1.5 system-ui, sans-serif; color: #18181b; background: white; }
-    main { max-width: 32rem; margin: 8vh auto; }
-    h1 { font-size: 1.5rem; }
-    a { color: #941d37; }
+    html, body { background: #b00020; color: #fff; }
+    body { margin: 0; font-family: Arial, sans-serif; }
+    main { min-height: 100vh; min-height: 100dvh; display: grid; place-content: center; gap: 1rem; text-align: center; }
+    .symbol { font-size: clamp(8rem, 22vmin, 15rem); font-weight: 800; line-height: 1; }
+    h1 { margin: 0; font-size: clamp(1.5rem, 5vw, 3rem); letter-spacing: .06em; }
   </style>
 </head>
 <body>
   <main>
-    <h1>Internal Dashboard</h1>
-    <p>Untuk melihat laporan, buka Bakerzin Form lalu pilih menu Internal Dashboard.</p>
-    <a href="/form/">Buka Bakerzin Form</a>
+    <span class="symbol" aria-hidden="true">!</span>
+    <h1>ACCESS DENIED</h1>
   </main>
 </body>
 </html>
